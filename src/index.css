@@ -18,6 +18,94 @@
   .btn-ghost { @apply btn border border-line text-slate-100 hover:border-violet hover:bg-panel; }
 }
 
+body {
+  background-image: radial-gradient(circle at 75% 8%, rgba(91,140,255,.09), transparent 20rem), radial-gradient(circle at 12% 38%, rgba(139,124,246,.06), transparent 22rem);
+  background-attachment: fixed;
+}
+
+.section-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity .65s ease, transform .65s ease;
+}
+
+.section-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.project-visual {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid #222b45;
+}
+
+.project-visual::before {
+  content: "";
+  position: absolute;
+  width: 18rem;
+  height: 18rem;
+  border-radius: 9999px;
+  background: rgba(139,124,246,.22);
+  filter: blur(55px);
+  right: -7rem;
+  top: -8rem;
+}
+
+.project-visual-hiresense {
+  background: linear-gradient(135deg, #171735 0%, #0d1220 70%);
+}
+
+.project-visual-ledger {
+  background: linear-gradient(135deg, #10283a 0%, #0d1220 70%);
+}
+
+.project-window {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: .9rem;
+  background: rgba(7,10,18,.82);
+  box-shadow: 0 24px 60px -25px rgba(0,0,0,.8);
+  transform: perspective(900px) rotateX(2deg);
+  transition: transform .4s ease;
+}
+
+.group:hover .project-window {
+  transform: perspective(900px) rotateX(0) translateY(-4px);
+}
+
+.project-screenshot {
+  min-height: 310px;
+  display: grid;
+  place-items: center;
+}
+
+.project-screenshot img {
+  background: white;
+}
+
+.carousel-button {
+  position: absolute;
+  top: 50%;
+  display: grid;
+  height: 2.25rem;
+  width: 2.25rem;
+  place-items: center;
+  transform: translateY(-50%);
+  border: 1px solid rgba(34,43,69,.12);
+  border-radius: 9999px;
+  background: rgba(255,255,255,.94);
+  color: #30384f;
+  box-shadow: 0 8px 24px rgba(23,29,51,.14);
+  transition: color .2s ease, transform .2s ease;
+}
+
+.carousel-button:hover {
+  color: #705feb;
+  transform: translateY(-50%) scale(1.05);
+}
+
 /* One entrance moment: the hero. */
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 .hero-in { animation: rise .7s ease-out both; }

@@ -1,14 +1,14 @@
 export const profile = {
   name: 'Arunraja N',
-  role: 'Python Developer | AI & Data Science',
-  tagline: 'I build practical applications using Python, backend technologies, databases, and AI APIs.',
+  role: 'Python Developer | AI & Data Science | Backend Developer',
+  tagline: 'Building practical applications with Python, backend technologies and Artificial Intelligence.',
   summary:
-    'B.Tech Artificial Intelligence and Data Science student seeking entry-level Python Developer, Junior Python Developer, and Backend Developer roles. I have built Python web applications with Flask and FastAPI, including TaskFlow, a MySQL-backed task management app, and completed internships in Java, machine learning, and AI data preparation.',
+    'B.Tech Artificial Intelligence and Data Science undergraduate with hands-on experience building AI-powered applications using Python, FastAPI, Flask, React.js, PostgreSQL and MySQL.',
   email: 'arunrajakrishnan12@gmail.com',
   phone: '+91-7305836584',
   github: 'https://github.com/arunraja124-stack',
   linkedin: 'https://www.linkedin.com/in/arunraja-n-54aa142a2',
-  resume: '/Arunraja_N_Resume.pdf',
+  resume: 'Arunraja_N_Resume.pdf',
   resumeName: 'Arunraja_N_Resume.pdf',
 }
 
@@ -26,25 +26,72 @@ export const certifications = [
 
 export const skills = [
   { group: 'Programming Languages', items: ['Python', 'Java', 'SQL'] },
-  { group: 'Backend Development', items: ['Flask', 'FastAPI', 'REST APIs'] },
-  { group: 'Database', items: ['MySQL', 'SQL Queries', 'CRUD Operations'] },
-  { group: 'AI & Generative AI', items: ['Google Gemini API', 'Machine Learning', 'Scikit-learn', 'YOLOv8', 'Object Detection', 'Image Annotation'] },
-  { group: 'Web Technologies', items: ['HTML', 'CSS', 'JavaScript'] },
+  { group: 'Backend Development', items: ['FastAPI', 'Flask', 'REST APIs'] },
+  { group: 'Frontend Development', items: ['React.js', 'HTML', 'CSS', 'JavaScript'] },
+  { group: 'Databases', items: ['PostgreSQL', 'MySQL', 'SQL Queries', 'CRUD Operations'] },
+  { group: 'AI & Machine Learning', items: ['Google Gemini API', 'Machine Learning', 'Scikit-learn', 'YOLOv8', 'OpenCV', 'NLP'] },
   { group: 'Developer Tools', items: ['Git', 'GitHub', 'VS Code', 'Jupyter Notebook'] },
 ]
 
 export const projects = [
   {
+    title: 'HireSense AI',
+    subtitle: 'AI-Powered Resume Screening & Job Matching Platform',
+    featured: true,
+    visual: 'hiresense',
+    stack: ['Python', 'FastAPI', 'React.js', 'PostgreSQL', 'AI/LLM'],
+    github: 'https://github.com/arunraja124-stack/HireSenseAI',
+    live: 'https://hire-sense-ai-rho.vercel.app/',
+    description: 'An AI-powered recruitment platform that analyzes resumes against job descriptions and identifies relevant skills and qualifications.',
+    images: [
+      { src: 'hiresense/home.png', alt: 'HireSense AI landing page' },
+      { src: 'hiresense/analysis-upload.png', alt: 'HireSense AI resume and job description upload interface' },
+      { src: 'hiresense/resume-insights.png', alt: 'HireSense AI resume insights and matching scores' },
+      { src: 'hiresense/evidence-analysis.png', alt: 'HireSense AI resume evidence analysis' },
+      { src: 'hiresense/suggestions.png', alt: 'HireSense AI improvement suggestions' },
+      { src: 'hiresense/history.png', alt: 'HireSense AI analysis history' },
+    ],
+    points: [
+      'Resume upload and text extraction.',
+      'AI-based resume evaluation and candidate ranking.',
+      'Secure FastAPI REST APIs with user authentication.',
+      'Role-based access and organization-level data isolation.',
+    ],
+  },
+  {
+    title: 'Smart Ledger',
+    subtitle: 'AI-Based Attendance Register Digitization System',
+    featured: true,
+    visual: 'ledger',
+    stack: ['React.js', 'Python', 'FastAPI', 'OpenCV', 'Tesseract OCR', 'MySQL'],
+    github: 'https://github.com/arunraja124-stack/Smartledger',
+    description: 'A web application that digitizes handwritten company attendance registers using OCR technology.',
+    images: [
+      { src: 'smartledger/documents-ocr.png', alt: 'SmartLedger document upload and saved OCR records interface' },
+      { src: 'smartledger/login-filled.png', alt: 'SmartLedger sign-in page with account details entered' },
+      { src: 'smartledger/login.png', alt: 'SmartLedger sign-in page' },
+      { src: 'smartledger/dashboard.png', alt: 'SmartLedger workspace dashboard and analytics' },
+      { src: 'smartledger/add-visitor.png', alt: 'SmartLedger form for adding a visitor register entry' },
+      { src: 'smartledger/purchases.png', alt: 'SmartLedger purchases management table' },
+    ],
+    points: [
+      'Image upload and OpenCV preprocessing.',
+      'Tesseract OCR for text extraction.',
+      'FastAPI backend and MySQL attendance records.',
+      'React interface for reviewing digitized attendance.',
+    ],
+  },
+  {
     title: 'TaskFlow',
     subtitle: 'Task Management Web Application',
-    featured: true,
+    visual: 'tasks',
     stack: ['Python', 'Flask', 'MySQL', 'REST API', 'Google Gemini API'],
     github: 'https://github.com/arunraja124-stack/TaskFlow',
     points: [
-      'Flask REST API with MySQL for creating, viewing, updating and deleting tasks and changing their status, with input validation.',
-      'Registration, login, password hashing, session authentication and CSRF protection; tasks are scoped to each user.',
-      'MySQL schema with keys and indexes; CRUD through parameterized mysql-connector-python queries.',
-      'Google Gemini API integration for AI task suggestions, plus analytics, Excel/PDF export, attendance tracking and Pytest API tests.',
+      'Task CRUD, registration and login.',
+      'Password hashing, sessions and CSRF protection.',
+      'Gemini-powered task suggestions.',
+      'Analytics and Excel/PDF exports.',
     ],
   },
   {
@@ -53,28 +100,26 @@ export const projects = [
     stack: ['Python', 'Flask', 'Google Gemini API'],
     github: 'https://github.com/arunraja124-stack/genai-project',
     points: [
-      'Flask backend that receives user queries and returns responses in the application.',
-      'Gemini API generates the answers; prompt engineering shapes the replies.',
+      'Web-based conversational interface.',
+      'Flask backend for user queries.',
+      'Gemini API integration.',
+      'Prompt engineering for generated responses.',
     ],
   },
   {
-    title: 'YOLO Retail Product Detection System',
-    subtitle: 'Computer vision with a model-serving API',
+    title: 'YOLO Retail Product Detection',
+    subtitle: 'Retail inventory computer vision system',
     stack: ['Python', 'YOLOv8', 'FastAPI'],
     github: 'https://github.com/arunraja124-stack/retail-yolo-inventory-system',
-    points: [
-      'YOLOv8 object detection to locate and identify retail products.',
-      'FastAPI backend serves model predictions to the application for inference.',
+    images: [
+      { src: 'yolo/product-detection-pb.png', alt: 'YOLO retail product detection with analytics for PB products' },
+      { src: 'yolo/retail-ai-scanner-cb.png', alt: 'Retail AI Scanner detecting and counting CB products' },
+      { src: 'yolo/retail-ai-scanner.png', alt: 'Retail AI Scanner image upload interface' },
     ],
-  },
-  {
-    title: 'AI-Based Procurement & Supplier Analytics System',
-    subtitle: 'Supplier analysis and procurement support',
-    stack: ['Python', 'FastAPI', 'Vercel', 'Google Cloud'],
-    github: 'https://github.com/arunraja124-stack/v0-saa-s-procurement-analytics',
     points: [
-      'FastAPI backend powering a web application for supplier analysis and procurement support.',
-      'Dashboards that present supplier and procurement data.',
+      'YOLOv8 retail product detection.',
+      'Object identification and localization.',
+      'FastAPI model-serving backend.',
     ],
   },
 ]
@@ -95,6 +140,6 @@ export const experience = [
 ]
 
 export const navLinks = [
-  ['About', '#about'], ['Skills', '#skills'], ['Projects', '#projects'],
-  ['Experience', '#experience'], ['Resume', '#resume'], ['Contact', '#contact'],
+  ['Home', '#top'], ['About', '#about'], ['Skills', '#skills'], ['Projects', '#projects'],
+  ['Experience', '#experience'], ['Education', '#education'], ['Certifications', '#certifications'], ['Contact', '#contact'],
 ]

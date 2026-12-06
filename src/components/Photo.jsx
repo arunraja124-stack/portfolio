@@ -10,7 +10,7 @@ export default function Photo() {
           <div className="grid h-full place-items-center font-display text-6xl font-bold text-violet-soft" role="img" aria-label="Initials AN">AN</div>
         ) : (
           <img
-            src="/arunraja.jpg"
+            src={`${import.meta.env.BASE_URL}arunraja.jpg`}
             alt="Portrait of Arunraja N wearing a black shirt, smiling, standing against a stone wall"
             width="720" height="918"
             className="h-full w-full object-cover"

@@ -4,8 +4,11 @@ import About from './components/About.jsx'
 import Skills from './components/Skills.jsx'
 import Projects from './components/Projects.jsx'
 import Experience from './components/Experience.jsx'
+import Education from './components/Education.jsx'
+import Certifications from './components/Certifications.jsx'
 import Resume from './components/Resume.jsx'
 import Contact from './components/Contact.jsx'
+import Footer from './components/Footer.jsx'
 
 export default function App() {
   return (
@@ -18,12 +21,12 @@ export default function App() {
         <Skills />
         <Projects />
         <Experience />
+        <Education />
+        <Certifications />
         <Resume />
         <Contact />
       </main>
-      <footer className="border-t border-line py-8 text-center text-sm text-mute">
-        © {new Date().getFullYear()} Arunraja N. Built with React, Vite and Tailwind CSS.
-      </footer>
+      <Footer />
     </>
   )
 }

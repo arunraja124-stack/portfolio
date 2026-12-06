@@ -13,7 +13,7 @@ export default function Resume() {
             <p className="text-sm text-mute">PDF · education, skills, internships and projects</p>
           </div>
         </div>
-        <a href={profile.resume} download={profile.resumeName} className="btn-primary"><Download size={16} aria-hidden="true" />Download Resume</a>
+        <a href={`${import.meta.env.BASE_URL}${profile.resume}`} download={profile.resumeName} className="btn-primary"><Download size={16} aria-hidden="true" />Download Resume</a>
       </div>
     </Section>
   )
